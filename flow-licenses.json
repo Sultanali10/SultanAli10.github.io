@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:12:22.486206Z",
+ "updated": "2026-12-05T22:37:52.943298Z",
  "codes": [
   {
    "hash": "08925203c699cf21863ae468bff54b7f826b74ea7f209f261c392077c9225166",
@@ -161,6 +161,12 @@
    "hash": "20a9eca7c1dea2902d025ac5efb12ab5ff00955cf1d939fca1cd8c6216211be5",
    "company": "حسين محمد حجازي",
    "expiry": "2026-12-31",
+   "status": "active"
+  },
+  {
+   "hash": "65b4a140b2cbdeef86dfc724d66a56aaa6a9540326e3008d250b3c1c9f9ec34d",
+   "company": "84",
+   "expiry": "2027-01-08",
    "status": "active"
   }
  ]
