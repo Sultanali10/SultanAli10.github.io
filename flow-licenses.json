@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:22:58.238841Z",
+ "updated": "2026-12-09T16:44:39.458812Z",
  "codes": [
   {
    "hash": "08925203c699cf21863ae468bff54b7f826b74ea7f209f261c392077c9225166",
@@ -161,6 +161,18 @@
    "hash": "0bca71ee2183139e37b64293f67a7e9543a36eafe5ea1e559cf1478d6d1b3814",
    "company": "شركة ريما الذهبية للتشغيل والصيانة",
    "expiry": "2027-01-08",
+   "status": "active"
+  },
+  {
+   "hash": "9d2df56dfde001baea0a1699a8cd9e0698ffb8d426cdf6e89d8f48de247098bb",
+   "company": "1419",
+   "expiry": "2027-01-08",
+   "status": "active"
+  },
+  {
+   "hash": "758fa9a480e1359e168665c534000fb5c89a7d2f3a63a696dba1d800eaaa00aa",
+   "company": "2087",
+   "expiry": "2027-01-11",
    "status": "active"
   }
  ]
