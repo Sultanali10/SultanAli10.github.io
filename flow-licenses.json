@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:51:38.377123Z",
+ "updated": "2026-12-11T23:49:41.058945Z",
  "codes": [
   {
    "hash": "08925203c699cf21863ae468bff54b7f826b74ea7f209f261c392077c9225166",
@@ -173,6 +173,12 @@
    "hash": "758fa9a480e1359e168665c534000fb5c89a7d2f3a63a696dba1d800eaaa00aa",
    "company": "2087",
    "expiry": "2027-01-11",
+   "status": "active"
+  },
+  {
+   "hash": "ee02f86a957769a88628fcf740777c6e37f6da3c5fcd8aa8b24080a428fdcf54",
+   "company": "2205",
+   "expiry": "2027-01-14",
    "status": "active"
   }
  ]
