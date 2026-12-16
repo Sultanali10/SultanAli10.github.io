@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:50:15.767909Z",
+ "updated": "2026-12-16T20:05:54.448184Z",
  "codes": [
   {
    "hash": "08925203c699cf21863ae468bff54b7f826b74ea7f209f261c392077c9225166",
@@ -191,6 +191,12 @@
    "hash": "60885cf421238ebb535abe2ff6f6b76e2a5419598449730982c5f05a60f17347",
    "company": "رقم الترخيص",
    "expiry": "2027-09-30",
+   "status": "active"
+  },
+  {
+   "hash": "9d2df56dfde001baea0a1699a8cd9e0698ffb8d426cdf6e89d8f48de247098bb",
+   "company": "1633",
+   "expiry": "2027-01-08",
    "status": "active"
   }
  ]
